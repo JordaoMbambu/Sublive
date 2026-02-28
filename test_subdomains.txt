@@ -1,0 +1,10 @@
+www.google.com
+mail.google.com
+www.example.com
+nonexistent.example.com
+www.github.com
+api.github.com
+httpbin.org
+www.cloudflare.com
+thissubdomaindoesnotexist123456.example.com
+www.wikipedia.org
